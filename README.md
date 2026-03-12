@@ -2,7 +2,6 @@
 
 A clean, modern navigation website for PC tools, AI tools, and development software. Built with pure HTML and CSS, designed for the US market.
 
-![PC Tool Navigator Screenshot](https://via.placeholder.com/1200x600/2563eb/ffffff?text=PC+Tool+Navigator+Screenshot)
 
 ## Features
 
@@ -150,5 +149,6 @@ For issues or questions:
 - Maintenance guide modal
 
 ---
+
 
 **Note**: Replace `[username]` and `[repository-name]` with your actual GitHub username and repository name. Add a screenshot of your site to replace the placeholder image.
