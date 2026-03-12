@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Tool Navigator | Essential Software Collection</title>
+    <meta name="description" content="A clean PC and AI tools navigation website helping you find the best productivity software">
+    <meta name="keywords" content="pc tools, ai tools, software, productivity, usa, american market">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔧</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-tools"></i>
+                <h1>PC Tool Navigator</h1>
+            </div>
+            <nav class="nav">
+                <a href="#pc-tools" class="nav-link active">
+                    <i class="fas fa-desktop"></i>
+                    <span>PC Tools</span>
+                </a>
+                <a href="#ai-tools" class="nav-link">
+                    <i class="fas fa-robot"></i>
+                    <span>AI Tools</span>
+                </a>
+                <a href="#dev-tools" class="nav-link">
+                    <i class="fas fa-code"></i>
+                    <span>Dev Tools</span>
+                </a>
+                <a href="#creative-ai-tools" class="nav-link">
+                    <i class="fas fa-palette"></i>
+                    <span>Creative AI</span>
+                </a>
+                <a href="#about" class="nav-link">
+                    <i class="fas fa-info-circle"></i>
+                    <span>About</span>
+                </a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for tools...">
+                <button id="searchBtn">Search</button>
+            </div>
+            <div class="search-tags">
+                <span class="tag">Featured</span>
+                <span class="tag">Free</span>
+                <span class="tag">Productivity</span>
+                <span class="tag">Design</span>
+                <span class="tag">Programming</span>
+                <span class="tag">Business</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- PC Tools Section -->
+            <section id="pc-tools" class="category-section">
+                <div class="category-header">
+                    <i class="fas fa-desktop"></i>
+                    <h2>PC Tools</h2>
+                    <p class="category-description">Essential desktop software to enhance your productivity and entertainment experience</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <!-- Tool Card 1 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-compress-arrows-alt"></i>
+                        </div>
+                        <h3 class="tool-title">WinRAR</h3>
+                        <p class="tool-description">Powerful compression software with excellent RAR and ZIP support</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag utility">Utility</span>
+                        </div>
+                        <a href="https://www.win-rar.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 2 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="tool-title">VLC Media Player</h3>
+                        <p class="tool-description">Free, open-source multimedia player that plays most multimedia files</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag media">Media</span>
+                        </div>
+                        <a href="https://www.videolan.org/vlc/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 3 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3 class="tool-title">Everything</h3>
+                        <p class="tool-description">Lightning-fast desktop search utility for Windows</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag productivity">Productivity</span>
+                        </div>
+                        <a href="https://www.voidtools.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 4 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-clipboard"></i>
+                        </div>
+                        <h3 class="tool-title">CopyQ</h3>
+                        <p class="tool-description">Advanced clipboard manager with editing and scripting features</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag productivity">Productivity</span>
+                        </div>
+                        <a href="https://hluk.github.io/CopyQ/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 5 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h3 class="tool-title">GIMP</h3>
+                        <p class="tool-description">Free and open-source image editor with professional features</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag design">Design</span>
+                        </div>
+                        <a href="https://www.gimp.org/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 6 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3 class="tool-title">CCleaner</h3>
+                        <p class="tool-description">System optimization, privacy and cleaning tool for Windows</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag utility">Utility</span>
+                        </div>
+                        <a href="https://www.ccleaner.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 7 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3 class="tool-title">qBittorrent</h3>
+                        <p class="tool-description">Free and reliable BitTorrent client with no ads</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag media">Media</span>
+                        </div>
+                        <a href="https://www.qbittorrent.org/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Tool Card 8 -->
+                    <div class="tool-card">
+                        <div class="tool-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="tool-title">Malwarebytes</h3>
+                        <p class="tool-description">Advanced malware protection and removal tool</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag security">Security</span>
+                        </div>
+                        <a href="https://www.malwarebytes.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- AI Tools Section -->
+            <section id="ai-tools" class="category-section">
+                <div class="category-header">
+                    <i class="fas fa-robot"></i>
+                    <h2>AI Tools</h2>
+                    <p class="category-description">Curated artificial intelligence tools for creation, analysis, and learning</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <!-- AI Tool Card 1 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3 class="tool-title">ChatGPT</h3>
+                        <p class="tool-description">OpenAI's conversational AI for writing, programming, and learning assistance</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://chat.openai.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 2 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="tool-title">Midjourney</h3>
+                        <p class="tool-description">AI image generation tool that creates art from text prompts</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://www.midjourney.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 3 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3 class="tool-title">Claude AI</h3>
+                        <p class="tool-description">Anthropic's AI assistant focused on safety and helpfulness</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://claude.ai/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 4 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="tool-title">GitHub Copilot</h3>
+                        <p class="tool-description">AI pair programmer that suggests code and entire functions</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://github.com/features/copilot" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 5 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <h3 class="tool-title">Grammarly</h3>
+                        <p class="tool-description">AI-powered writing assistant for grammar and style improvements</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://www.grammarly.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 6 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="tool-title">Jasper AI</h3>
+                        <p class="tool-description">AI content creation platform for marketing and business writing</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://www.jasper.ai/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 7 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <h3 class="tool-title">DALL-E</h3>
+                        <p class="tool-description">OpenAI's image generation AI that creates realistic images</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://openai.com/dall-e-3" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- AI Tool Card 8 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="tool-title">Runway ML</h3>
+                        <p class="tool-description">Creative suite with AI tools for video, image, and 3D generation</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI</span>
+                        </div>
+                        <a href="https://runwayml.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Development Tools Section -->
+            <section id="dev-tools" class="category-section">
+                <div class="category-header">
+                    <i class="fas fa-code"></i>
+                    <h2>Development Tools</h2>
+                    <p class="category-description">Essential tools for programmers and developers</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <!-- Development Tool Card 1 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fas fa-terminal"></i>
+                        </div>
+                        <h3 class="tool-title">Visual Studio Code</h3>
+                        <p class="tool-description">Lightweight code editor with extensive extension support</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://code.visualstudio.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 2 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fab fa-git-alt"></i>
+                        </div>
+                        <h3 class="tool-title">Git</h3>
+                        <p class="tool-description">Distributed version control system for tracking code changes</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://git-scm.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 3 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3 class="tool-title">MySQL Workbench</h3>
+                        <p class="tool-description">Visual database design and administration tool for MySQL</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://www.mysql.com/products/workbench/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 4 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fas fa-server"></i>
+                        </div>
+                        <h3 class="tool-title">Postman</h3>
+                        <p class="tool-description">API platform for building and testing APIs</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://www.postman.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 5 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fab fa-docker"></i>
+                        </div>
+                        <h3 class="tool-title">Docker Desktop</h3>
+                        <p class="tool-description">Containerization platform for developing, shipping, and running applications</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://www.docker.com/products/docker-desktop/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 6 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <h3 class="tool-title">Node.js</h3>
+                        <p class="tool-description">JavaScript runtime built on Chrome's V8 JavaScript engine</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://nodejs.org/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 7 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3 class="tool-title">npm</h3>
+                        <p class="tool-description">Package manager for JavaScript and the world's largest software registry</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://www.npmjs.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Development Tool Card 8 -->
+                    <div class="tool-card">
+                        <div class="tool-icon dev">
+                            <i class="fas fa-bug"></i>
+                        </div>
+                        <h3 class="tool-title">Chrome DevTools</h3>
+                        <p class="tool-description">Set of web developer tools built directly into Google Chrome</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag dev-tag">Development</span>
+                        </div>
+                        <a href="https://developer.chrome.com/docs/devtools/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Creative AI Tools Section -->
+            <section id="creative-ai-tools" class="category-section">
+                <div class="category-header">
+                    <i class="fas fa-palette"></i>
+                    <h2>Creative AI Tools</h2>
+                    <p class="category-description">Advanced AI tools for creative work and specialized tasks</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <!-- Creative AI Tool Card 1 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h3 class="tool-title">Boomy</h3>
+                        <p class="tool-description">Create original songs using AI, no music experience required</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI Music</span>
+                        </div>
+                        <a href="https://boomy.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 2 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="tool-title">Descript</h3>
+                        <p class="tool-description">AI-powered video editing with transcription and voice cloning</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI Video</span>
+                        </div>
+                        <a href="https://www.descript.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 3 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-headphones"></i>
+                        </div>
+                        <h3 class="tool-title">Murf AI</h3>
+                        <p class="tool-description">AI voice generator with realistic text-to-speech voices</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI Voice</span>
+                        </div>
+                        <a href="https://murf.ai/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 4 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3 class="tool-title">QuillBot</h3>
+                        <p class="tool-description">AI writing assistant for paraphrasing, grammar checking, and summarizing</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI Writing</span>
+                        </div>
+                        <a href="https://quillbot.com/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 5 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-photo-video"></i>
+                        </div>
+                        <h3 class="tool-title">Pika Labs</h3>
+                        <p class="tool-description">AI video generation platform for creating short videos from text</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag free">Free</span>
+                            <span class="tool-tag ai-tag">AI Video</span>
+                        </div>
+                        <a href="https://www.pika.art/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 6 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-paint-brush"></i>
+                        </div>
+                        <h3 class="tool-title">Leonardo AI</h3>
+                        <p class="tool-description">AI image generation with fine-tuned models and creative control</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI Art</span>
+                        </div>
+                        <a href="https://leonardo.ai/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 7 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3 class="tool-title">Synthesia</h3>
+                        <p class="tool-description">Create AI-generated videos with realistic avatars from text</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag paid">Paid</span>
+                            <span class="tool-tag ai-tag">AI Avatars</span>
+                        </div>
+                        <a href="https://www.synthesia.io/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                    
+                    <!-- Creative AI Tool Card 8 -->
+                    <div class="tool-card">
+                        <div class="tool-icon ai">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <h3 class="tool-title">Perplexity AI</h3>
+                        <p class="tool-description">AI-powered search engine with real-time information and citations</p>
+                        <div class="tool-tags">
+                            <span class="tool-tag freemium">Freemium</span>
+                            <span class="tool-tag ai-tag">AI Search</span>
+                        </div>
+                        <a href="https://www.perplexity.ai/" target="_blank" class="tool-link">
+                            Visit Site <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- About Section -->
+    <footer id="about" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-tools"></i>
+                        <h2>PC Tool Navigator</h2>
+                    </div>
+                    <p class="footer-description">
+                        A clean, practical PC tools navigation website helping users quickly find the best software to boost productivity.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#pc-tools">PC Tools</a></li>
+                        <li><a href="#ai-tools">AI Tools</a></li>
+                        <li><a href="#dev-tools">Development Tools</a></li>
+                        <li><a href="#creative-ai-tools">Creative AI Tools</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms-of-use.html">Terms of Use</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 PC Tool Navigator</p>
+            </div>
+        </div>
+    </footer>
+    
+
+    
+    <!-- 简单的JavaScript用于交互 -->
+    <script>
+        // 导航菜单切换
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.querySelector('.nav').classList.toggle('mobile-active');
+        });
+        
+        // 导航链接激活状态
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // 如果是锚点链接，允许默认行为
+                if (this.getAttribute('href').startsWith('#')) {
+                    // 移除所有激活状态
+                    document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                    // 添加当前激活状态
+                    this.classList.add('active');
+                    
+                    // 移动端点击后关闭菜单
+                    if (window.innerWidth <= 768) {
+                        document.querySelector('.nav').classList.remove('mobile-active');
+                    }
+                }
+            });
+        });
+        
+        // 搜索功能（简单实现）
+        document.getElementById('searchBtn').addEventListener('click', function() {
+            const searchTerm = document.getElementById('searchInput').value.toLowerCase();
+            if (searchTerm.trim() === '') return;
+            
+            // 简单搜索实现
+            const toolCards = document.querySelectorAll('.tool-card');
+            toolCards.forEach(card => {
+                const title = card.querySelector('.tool-title').textContent.toLowerCase();
+                const description = card.querySelector('.tool-description').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                    card.style.display = 'block';
+                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+            
+            // If no results found, show message
+            const visibleCards = Array.from(toolCards).filter(card => card.style.display !== 'none');
+            if (visibleCards.length === 0) {
+                alert('No matching tools found. Please try different keywords.');
+            }
+        });
+        
+        // 按Enter键搜索
+        document.getElementById('searchInput').addEventListener('keyup', function(e) {
+            if (e.key === 'Enter') {
+                document.getElementById('searchBtn').click();
+            }
+        });
+        
+        // 清除搜索
+        document.getElementById('searchInput').addEventListener('input', function() {
+            if (this.value.trim() === '') {
+                const toolCards = document.querySelectorAll('.tool-card');
+                toolCards.forEach(card => {
+                    card.style.display = 'block';
+                });
+            }
+        });
+        
+
+        
+        // 页面加载时高亮当前部分
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.category-section');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.clientHeight;
+                
+                if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Scroll to top button
+        const scrollTopBtn = document.createElement('button');
+        scrollTopBtn.className = 'scroll-top';
+        scrollTopBtn.innerHTML = '<i class="fas fa-chevron-up"></i>';
+        scrollTopBtn.title = 'Scroll to top';
+        document.body.appendChild(scrollTopBtn);
+        
+        // Show/hide scroll to top button
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+        
+        // Scroll to top functionality
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Initialize tool cards with animation delay
+        document.querySelectorAll('.tool-card').forEach((card, index) => {
+            card.style.animationDelay = `${index * 0.05}s`;
+        });
+    </script>
+</body>
+</html>
